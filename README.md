@@ -42,3 +42,5 @@ These results motivate a prospective, multi-corpus study with frozen scoring rul
 - A methodological report identifying which workflow components help, fail, or transfer between scientific domains.
 
 The preview will not expose private research strategy, unpublished manuscripts, private datasets, or active held-out benchmark answers.
+
+*Editorial note: this overview was drafted with AI assistance from the project's recorded experimental summaries. It is an informational preview, not a formal research publication.*
