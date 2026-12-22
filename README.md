@@ -14,6 +14,10 @@ This repository is a **public research overview**, not the full REIN implementat
 
 The proposed evaluation treats formal proof checking, independent symbolic/numerical calculations, physical invariants, and executable regression tests as evidence rather than relying on model agreement. A model's assertion that a check passed is not a substitute for an executed check.
 
+## Related research
+
+OpenAI's December 2026 study, [*Staying in the loop: Measuring human oversight of agent-mediated AI research*](https://openai.com/index/human-oversight-of-ai-research/), highlights the gap between what research agents decide and what their users understand. REIN's proposed evaluation extends this question to evidence-grounded mathematical and computational science workflows, including objective assessment of decision transparency and researcher understanding. This is a proposed extension, not a replication or a claim of affiliation with OpenAI.
+
 ## Prior public work
 
 [Physmath-harness-marketplace](https://github.com/cosmosapjw-quantum/Physmath-harness-marketplace) contains two earlier research and scientific-coding harnesses, including structured research contracts, hypothesis management, source audits, numerical validation, independent reviews, and reproducibility closeout. The marketplace is a public software artifact; it is not a peer-reviewed evaluation of efficacy.
