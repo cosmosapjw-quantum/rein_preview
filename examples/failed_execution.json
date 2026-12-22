@@ -1,0 +1,45 @@
+{
+  "schema": "public-evidence-1",
+  "dependencies": [
+    {
+      "id": "model",
+      "identity": "toy-input-v1"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "obs",
+      "source": "synthetic example record",
+      "dependency_ids": [
+        "model"
+      ],
+      "dependency_snapshot": {
+        "model": "toy-input-v1"
+      }
+    }
+  ],
+  "executions": [
+    {
+      "id": "calc",
+      "status": "completed",
+      "command": [
+        "example-check"
+      ],
+      "exit_code": 1
+    }
+  ],
+  "tests": [
+    {
+      "id": "t",
+      "kind": "execution",
+      "verdict": "PASS",
+      "evidence_ids": [
+        "obs"
+      ],
+      "execution_ids": [
+        "calc"
+      ],
+      "expected_exit_code": 0
+    }
+  ]
+}

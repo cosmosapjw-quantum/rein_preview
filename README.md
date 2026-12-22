@@ -4,7 +4,7 @@
 
 REIN is an ongoing research project by Jiwon Park, motivated by practical failures encountered when using language models in theoretical physics, cosmology, numerical analysis, and scientific software. Its central question is whether an AI research workflow can make useful scientific progress while keeping its claims, evidence, uncertainty, and code changes independently auditable.
 
-This repository is a **public research overview**, not the full REIN implementation, a downloadable agent, or a claim of benchmark superiority. The private research system and unpublished research materials are not distributed here.
+This repository is a **public research overview with a limited executable evidence-record excerpt**, not the full REIN implementation, a downloadable research agent, or a claim of benchmark superiority. The private research system and unpublished research materials are not distributed here.
 
 ## Research questions
 
@@ -39,6 +39,23 @@ The 30 opportunities per condition are ten reference defects repeated across thr
 
 These results motivate a prospective, multi-corpus study with frozen scoring rules, resource-matched conditions, explicit uncertainty assessment, adjudication of additional findings, and hidden regression checks. The study would report negative results and trade-offs alongside improvements.
 
+## Executable public evidence-record excerpt (v0.1)
+
+A limited, MIT-licensed executable subset of the REIN v1.4.1 evidence-record checker is now included. It adapts the basic reference, dependency-snapshot and execution/test consistency checks from the private `run_record.py` module into a self-contained reduced public schema. The original private schema is intentionally not distributed. The excerpt does not provide agent orchestration, search, model calls, the full verification workflow, or independent proof of scientific validity.
+
+From the repository root, with Python 3.12 (no external dependencies):
+
+```bash
+python -m unittest discover -s tests -v
+python evidence_preview.py examples/consistent.json
+python evidence_preview.py examples/stale.json
+python evidence_preview.py examples/failed_execution.json
+```
+
+The test suite has 15 tests. The consistent record should exit 0; both intentionally inconsistent records should exit 1. These records are synthetic demonstrations, not authenticated observations or a model benchmark. Recorded commands are treated as strings and never executed.
+
+The accompanying [portable evidence skill](skills/rein-evidence-preview/SKILL.md) explains how to use the excerpt responsibly. For independent scientific computations and public synthetic benchmark controls, see [Research Foundry Public](https://github.com/cosmosapjw-quantum/research_foundry_public).
+
 ## Intended research outputs
 
 - A leakage-resistant evaluation protocol and release-cleared task fixtures.
@@ -48,3 +65,4 @@ These results motivate a prospective, multi-corpus study with frozen scoring rul
 The preview will not expose private research strategy, unpublished manuscripts, private datasets, or active held-out benchmark answers.
 
 *Editorial note: this overview was drafted with AI assistance from the project's recorded experimental summaries. It is an informational preview, not a formal research publication.*
+
